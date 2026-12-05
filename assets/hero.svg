@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="300" viewBox="0 0 1600 300" role="img" aria-label="Hi, I'm Kamil" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>@font-face{font-family:"SG";font-weight:700;src:url(data:font/ttf;base64,AAEAAAAQAQAABAAAR0RFRgAaAA8AAAksAAAAHEdQT1Ms2yVEAAAJSAAAARpHU1VCuPq49AAACmQAAAAqT1MvMhI3VDwAAAQEAAAAYFNUQVR5k2tJAAAKkAAAACpjbWFwAa8BdAAABGQAAABsZ2FzcAAAABAAAAkkAAAACGdseWYnNUKnAAABDAAAAixoZWFkJnGQxgAAA3QAAAA2aGhlYQheARoAAAPgAAAAJGhtdHgVmALlAAADrAAAADRsb2NhAyADuwAAA1gAAAAcbWF4cAAeAMMAAAM4AAAAIG5hbWVthJYYAAAE2AAABCxwb3N0/58AMgAACQQAAAAgcHJlcGgGjIUAAATQAAAABwABAEIAAAJOArwACwAAcxEzESERMxEjESERQoQBBISE/vwCvP7fASH9RAEj/t0AAQBCAAAAxgK8AAMAAHMRMxFChAK8/UQAAQBCAAACbgK8AAwAAHMRMxEzEzMBASMDIxFChBLjqf7cAS6u6BICvP7qARb+p/6dARz+5AAAAgAm//ICLAH+ACYAMQAAVyImJjU0NjYzMzU0JiMiBgcnPgIzMhYVFRQzMxUjIiY1NSMOAicyNjU1IyIGFRQW4DVUMTFXOIgsMC8uB3QMNVlAYnIcKFQlMBMEHDweNUN/IygqDiVHMzNFIxwjLSsiJyY/J2JduR5oJB4BDCceZjsxCh4bGyIA//8ANAAAANYCygYmAAwAAAAGAAsMAAABAEYAAADEArwAAwAAcxEzEUZ+Arz9RAABAEYAAAMUAfgAJQAAcxEzFTM2NjMyFhczNjYzMhYWFREjETQmIyIGFREjETQmIyIGFRFGfBINPDE1QBESET45LkstfiomKy9+KiYrLwHwNhklKSEgKidPPP66AT0pKTcz/tsBPSkpNzP+2///ADYBiQDwAsoGBwAKAAACHAABADb/bQDwAK4AEgAAVzUzMjU1IyImNTQ2MzIWFRUUI08nLhEoNTUoKTRwk0QuIDAlKDIzK3NwAAEAKAIqAMoCygALAABTIiY1NDYzMhYVFAZ5Ii8vIiMuLgIqLCQkLCwkJCwAAQBGAAAAxAHwAAMAAHMRMxFGfgHw/hAAAQAAAA0AXAAIAGQABQABAAAAAAAAAAAAAAAAAAMAAgAAAAAAAAAXACMAPgCCAI0AmQDPANgA9AEKARYAAQAAAAIAADWkBMdfDzz1AAMD6AAAAADbnCKZAAAAAOc6KgD/rf7cBNYEbgAAAAYAAgAAAAAAAAOOAF8A/gAAApAAQgEIAEICcgBCAkIAJgEKADQBCgBGA1YARgEmADYBJgA2AAAAKAEKAEYAAQAAA9j+3AAABQD/rf0wBNYAAQAAAAAAAAAAAAAAAAAAAA0ABAI2ArwABQAAAooCWAAAAEsCigJYAAABXgAyASMAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAARksAAADAACAAbQPY/twAAAR+ASQAAAABAAAAAAHmArwAAAAgAAMAAAACAAAAAwAAABQAAwABAAAAFAAEAFgAAAASABAAAwACACAAJwAsAEkASwBhAGkAbf//AAAAIAAnACwASABLAGEAaQBs////4f/i/97/uv+5/6T/nf+bAAEAAAAAAAAAAAAAAAAAAAAAAAC4Af+FsASNAAAAABEA0gADAAEECQAAAMQAAAADAAEECQABACYAxAADAAEECQACAA4A6gADAAEECQADADYA+AADAAEECQAEACYAxAADAAEECQAFABoBLgADAAEECQAGACQBSAADAAEECQAIAB4BbAADAAEECQAJAB4BbAADAAEECQALAEABigADAAEECQAMAEABigADAAEECQANASIBygADAAEECQAOADYC7AADAAEECQAQABoDIgADAAEECQARAAoDPAADAAEECQEAAAwDRgADAAEECQEEAAgDUgBDAG8AcAB5AHIAaQBnAGgAdAAgADIAMAAyADAAIABUAGgAZQAgAFMAcABhAGMAZQAgAEcAcgBvAHQAZQBzAGsAIABQAHIAbwBqAGUAYwB0ACAAQQB1AHQAaABvAHIAcwAgACgAaAB0AHQAcABzADoALwAvAGcAaQB0AGgAdQBiAC4AYwBvAG0ALwBmAGwAbwByAGkAYQBuAGsAYQByAHMAdABlAG4ALwBzAHAAYQBjAGUALQBnAHIAbwB0AGUAcwBrACkAUwBwAGEAYwBlACAARwByAG8AdABlAHMAawAgAEwAaQBnAGgAdABSAGUAZwB1AGwAYQByADIALgAwADAAMAA7AEYASwA7AFMAcABhAGMAZQBHAHIAbwB0AGUAcwBrAC0ATABpAGcAaAB0AFYAZQByAHMAaQBvAG4AIAAyAC4AMAAwADAAUwBwAGEAYwBlAEcAcgBvAHQAZQBzAGsALQBMAGkAZwBoAHQARgBsAG8AcgBpAGEAbgAgAEsAYQByAHMAdABlAG4AaAB0AHQAcABzADoALwAvAGYAbwBuAHQAcwAuAGYAbABvAHIAaQBhAG4AawBhAHIAcwB0AGUAbgAuAGMAbwBtAFQAaABpAHMAIABGAG8AbgB0ACAAUwBvAGYAdAB3AGEAcgBlACAAaQBzACAAbABpAGMAZQBuAHMAZQBkACAAdQBuAGQAZQByACAAdABoAGUAIABTAEkATAAgAE8AcABlAG4AIABGAG8AbgB0ACAATABpAGMAZQBuAHMAZQAsACAAVgBlAHIAcwBpAG8AbgAgADEALgAxAC4AIABUAGgAaQBzACAAbABpAGMAZQBuAHMAZQAgAGkAcwAgAGEAdgBhAGkAbABhAGIAbABlACAAdwBpAHQAaAAgAGEAIABGAEEAUQAgAGEAdAA6ACAAaAB0AHQAcABzADoALwAvAHMAYwByAGkAcAB0AHMALgBzAGkAbAAuAG8AcgBnAC8ATwBGAEwAaAB0AHQAcABzADoALwAvAHMAYwByAGkAcAB0AHMALgBzAGkAbAAuAG8AcgBnAC8ATwBGAEwAUwBwAGEAYwBlACAARwByAG8AdABlAHMAawBMAGkAZwBoAHQAVwBlAGkAZwBoAHQAQgBvAGwAZAADAAAAAAAA/5wAMgAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAf//AA8AAQAAAAwAAAAAAAAAAgACAAIABQABAAcACAABAAEAAAAKACQAMgACREZMVAAObGF0bgAOAAQAAAAA//8AAQAAAAFrZXJuAAgAAAABAAAAAQAEAAIACAACAAoAMAABAA4ABAAAAAIAFgAcAAEAAgABAAoAAQAK/+IAAgAB/+IABgAAAAIAgAAEAAAAigCiAAgABwAAAAAAAAAAAAD/6AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/+4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/qAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgABAAIACgAAAAEAAgAJAAEAAQAHAAAAAwAEAAIABQAGAAEABQAGAAEABAADAAIABQAGAAAAAQAAAAoAJgAoAAJERkxUAA5sYXRuABgABAAAAAD//wAAAAAAAAAAAAAAAAABAAEACAABAAAAFAABAAAAHAACd2dodAEAAAAAAgABAAAAAAEEArwAAAAA) format("truetype");}</style>
+    <linearGradient id="stroke" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff7a1a" stop-opacity="0.25"/>
+      <stop offset="0.5" stop-color="#ff7a1a"/>
+      <stop offset="1" stop-color="#ffb26b"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff7a1a" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#ff7a1a" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff7a1a"/>
+      <stop offset="1" stop-color="#ffb26b"/>
+    </linearGradient>
+    <radialGradient id="hole" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset="0.5" stop-color="#000" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="behindText" maskUnits="userSpaceOnUse" x="0" y="0" width="1600" height="300">
+      <rect width="1600" height="300" fill="#fff"/>
+      <ellipse cx="800.0" cy="150.0" rx="440" ry="105" fill="url(#hole)"/>
+    </mask>
+    <clipPath id="frame"><rect width="1600" height="300" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1600" height="300" fill="#0d1117"/>
+    <g mask="url(#behindText)">
+      <path d="M-48.0,162.0 C-10.7,161.0 112.0,163.0 176.0,156.0 C240.0,149.0 280.0,114.0 336.0,120.0 C392.0,126.0 453.3,183.0 512.0,192.0 C570.7,201.0 632.0,188.0 688.0,174.0 C744.0,160.0 792.0,121.5 848.0,108.0 C904.0,94.5 968.0,83.0 1024.0,93.0 C1080.0,103.0 1128.0,171.5 1184.0,168.0 C1240.0,164.5 1282.7,92.0 1360.0,72.0 C1437.3,52.0 1600.0,52.0 1648.0,48.0 L1648.0,300 L-48.0,300 Z" fill="url(#area)" opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.45;0.62;0.88;1" dur="7s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-48.0,162.0 C-10.7,161.0 112.0,163.0 176.0,156.0 C240.0,149.0 280.0,114.0 336.0,120.0 C392.0,126.0 453.3,183.0 512.0,192.0 C570.7,201.0 632.0,188.0 688.0,174.0 C744.0,160.0 792.0,121.5 848.0,108.0 C904.0,94.5 968.0,83.0 1024.0,93.0 C1080.0,103.0 1128.0,171.5 1184.0,168.0 C1240.0,164.5 1282.7,92.0 1360.0,72.0 C1437.3,52.0 1600.0,52.0 1648.0,48.0" pathLength="1" fill="none" stroke="url(#stroke)" stroke-width="16" stroke-opacity="0.06" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;0" keyTimes="0;0.6;0.88;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0 0 1 1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;1;0" keyTimes="0;0.6;0.88;1" dur="7s" repeatCount="indefinite"/></path>
+      <path d="M-48.0,162.0 C-10.7,161.0 112.0,163.0 176.0,156.0 C240.0,149.0 280.0,114.0 336.0,120.0 C392.0,126.0 453.3,183.0 512.0,192.0 C570.7,201.0 632.0,188.0 688.0,174.0 C744.0,160.0 792.0,121.5 848.0,108.0 C904.0,94.5 968.0,83.0 1024.0,93.0 C1080.0,103.0 1128.0,171.5 1184.0,168.0 C1240.0,164.5 1282.7,92.0 1360.0,72.0 C1437.3,52.0 1600.0,52.0 1648.0,48.0" pathLength="1" fill="none" stroke="url(#stroke)" stroke-width="9" stroke-opacity="0.12" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;0" keyTimes="0;0.6;0.88;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0 0 1 1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;1;0" keyTimes="0;0.6;0.88;1" dur="7s" repeatCount="indefinite"/></path>
+      <path d="M-48.0,162.0 C-10.7,161.0 112.0,163.0 176.0,156.0 C240.0,149.0 280.0,114.0 336.0,120.0 C392.0,126.0 453.3,183.0 512.0,192.0 C570.7,201.0 632.0,188.0 688.0,174.0 C744.0,160.0 792.0,121.5 848.0,108.0 C904.0,94.5 968.0,83.0 1024.0,93.0 C1080.0,103.0 1128.0,171.5 1184.0,168.0 C1240.0,164.5 1282.7,92.0 1360.0,72.0 C1437.3,52.0 1600.0,52.0 1648.0,48.0" pathLength="1" fill="none" stroke="url(#stroke)" stroke-width="4" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;0" keyTimes="0;0.6;0.88;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0 0 1 1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;1;0" keyTimes="0;0.6;0.88;1" dur="7s" repeatCount="indefinite"/></path>
+    </g>
+    <g mask="url(#behindText)"><g>
+      <circle r="14" fill="#ff7a1a" fill-opacity="0.18"/>
+      <circle r="6" fill="#ffe2c7"/>
+      <animateMotion path="M-48.0,162.0 C-10.7,161.0 112.0,163.0 176.0,156.0 C240.0,149.0 280.0,114.0 336.0,120.0 C392.0,126.0 453.3,183.0 512.0,192.0 C570.7,201.0 632.0,188.0 688.0,174.0 C744.0,160.0 792.0,121.5 848.0,108.0 C904.0,94.5 968.0,83.0 1024.0,93.0 C1080.0,103.0 1128.0,171.5 1184.0,168.0 C1240.0,164.5 1282.7,92.0 1360.0,72.0 C1437.3,52.0 1600.0,52.0 1648.0,48.0" keyPoints="0;1;1;1" keyTimes="0;0.6;0.88;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0 0 1 1" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;0.05;0.6;0.88;1" dur="7s" repeatCount="indefinite"/>
+    </g></g>
+    <text x="800.0" y="184.0" text-anchor="middle" font-family="SG,-apple-system,'Segoe UI',sans-serif" font-size="96" font-weight="700" letter-spacing="-1" fill="#e6edf3">Hi, I'm <tspan fill="url(#name)">Kamil</tspan></text>
+  </g>
+  <rect x="1" y="1" width="1598" height="298" rx="20" fill="none" stroke="#30363d" stroke-width="2"/>
+</svg>
