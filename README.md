@@ -15,20 +15,7 @@
 
 ## Tech Stack
 
-**Languages**\
-<img src="https://go-skill-icons.vercel.app/api/icons?i=py,ts,js,cs,php,html,css" alt="Python, TypeScript, JavaScript, C#, PHP, HTML5, CSS">
-
-**Frameworks**\
-<img src="https://go-skill-icons.vercel.app/api/icons?i=react,fastapi" alt="React, FastAPI">
-
-**ML & Data**\
-<img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch,sklearn,pandas,numpy" alt="PyTorch, scikit-learn, pandas, NumPy">
-
-**Databases**\
-<img src="https://go-skill-icons.vercel.app/api/icons?i=plsql,postgresql,mariadb,mongodb" alt="PL/SQL, PostgreSQL, MariaDB, MongoDB">
-
-**Tools**\
-<img src="https://go-skill-icons.vercel.app/api/icons?i=git,github" alt="Git, GitHub"><img src="assets/docker.svg" alt="Docker"><img src="https://go-skill-icons.vercel.app/api/icons?i=linux,ps,davinci" alt="Linux, Photoshop, DaVinci Resolve">
+<img src="assets/stack.svg" width="100%" alt="Languages: Python, TypeScript, JavaScript, C#, PHP, HTML5, CSS. Frameworks: React, FastAPI. Databases: PL/SQL, PostgreSQL, MariaDB, MongoDB. ML &amp; Data: PyTorch, scikit-learn, pandas, NumPy. Tools: Git, GitHub, Docker, Linux, Photoshop, DaVinci Resolve.">
 
 </div>
 
