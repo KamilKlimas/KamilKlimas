@@ -15,31 +15,28 @@
       <stop offset="0" stop-color="#ff7a1a"/>
       <stop offset="1" stop-color="#ffb26b"/>
     </linearGradient>
-    <radialGradient id="hole" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#000"/>
-      <stop offset="0.5" stop-color="#000" stop-opacity="0.8"/>
-      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    <radialGradient id="veil" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.5" stop-color="#0d1117" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#0d1117" stop-opacity="0"/>
     </radialGradient>
-    <mask id="behindText" maskUnits="userSpaceOnUse" x="0" y="0" width="1600" height="300">
-      <rect width="1600" height="300" fill="#fff"/>
-      <ellipse cx="800.0" cy="150.0" rx="440" ry="105" fill="url(#hole)"/>
-    </mask>
     <clipPath id="frame"><rect width="1600" height="300" rx="20"/></clipPath>
   </defs>
 
   <g clip-path="url(#frame)">
     <rect width="1600" height="300" fill="#0d1117"/>
-    <g mask="url(#behindText)">
+    <g>
       <path d="M-48.0,162.0 C-10.7,161.0 112.0,163.0 176.0,156.0 C240.0,149.0 280.0,114.0 336.0,120.0 C392.0,126.0 453.3,183.0 512.0,192.0 C570.7,201.0 632.0,188.0 688.0,174.0 C744.0,160.0 792.0,121.5 848.0,108.0 C904.0,94.5 968.0,83.0 1024.0,93.0 C1080.0,103.0 1128.0,171.5 1184.0,168.0 C1240.0,164.5 1282.7,92.0 1360.0,72.0 C1437.3,52.0 1600.0,52.0 1648.0,48.0 L1648.0,300 L-48.0,300 Z" fill="url(#area)" opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.45;0.62;0.88;1" dur="7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.45;0.62;0.88;1" begin="1s" dur="7s" repeatCount="indefinite"/>
       </path>
-      <path d="M-48.0,162.0 C-10.7,161.0 112.0,163.0 176.0,156.0 C240.0,149.0 280.0,114.0 336.0,120.0 C392.0,126.0 453.3,183.0 512.0,192.0 C570.7,201.0 632.0,188.0 688.0,174.0 C744.0,160.0 792.0,121.5 848.0,108.0 C904.0,94.5 968.0,83.0 1024.0,93.0 C1080.0,103.0 1128.0,171.5 1184.0,168.0 C1240.0,164.5 1282.7,92.0 1360.0,72.0 C1437.3,52.0 1600.0,52.0 1648.0,48.0" pathLength="1" fill="none" stroke="url(#stroke)" stroke-width="4.5" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;0" keyTimes="0;0.6;0.88;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0 0 1 1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;1;0" keyTimes="0;0.6;0.88;1" dur="7s" repeatCount="indefinite"/></path>
+      <path d="M-48.0,162.0 C-10.7,161.0 112.0,163.0 176.0,156.0 C240.0,149.0 280.0,114.0 336.0,120.0 C392.0,126.0 453.3,183.0 512.0,192.0 C570.7,201.0 632.0,188.0 688.0,174.0 C744.0,160.0 792.0,121.5 848.0,108.0 C904.0,94.5 968.0,83.0 1024.0,93.0 C1080.0,103.0 1128.0,171.5 1184.0,168.0 C1240.0,164.5 1282.7,92.0 1360.0,72.0 C1437.3,52.0 1600.0,52.0 1648.0,48.0" pathLength="1" fill="none" stroke="url(#stroke)" stroke-width="4.5" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;0" keyTimes="0;0.6;0.88;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0 0 1 1" begin="1s" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;1;0" keyTimes="0;0.6;0.88;1" begin="1s" dur="7s" repeatCount="indefinite"/></path>
     </g>
-    <g mask="url(#behindText)"><g>
+    <g opacity="0">
       <circle r="7" fill="#ffe2c7" stroke="#ff7a1a" stroke-width="2.5"/>
-      <animateMotion path="M-48.0,162.0 C-10.7,161.0 112.0,163.0 176.0,156.0 C240.0,149.0 280.0,114.0 336.0,120.0 C392.0,126.0 453.3,183.0 512.0,192.0 C570.7,201.0 632.0,188.0 688.0,174.0 C744.0,160.0 792.0,121.5 848.0,108.0 C904.0,94.5 968.0,83.0 1024.0,93.0 C1080.0,103.0 1128.0,171.5 1184.0,168.0 C1240.0,164.5 1282.7,92.0 1360.0,72.0 C1437.3,52.0 1600.0,52.0 1648.0,48.0" keyPoints="0;1;1;1" keyTimes="0;0.6;0.88;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0 0 1 1" dur="7s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;0.05;0.6;0.88;1" dur="7s" repeatCount="indefinite"/>
-    </g></g>
+      <animateMotion path="M-48.0,162.0 C-10.7,161.0 112.0,163.0 176.0,156.0 C240.0,149.0 280.0,114.0 336.0,120.0 C392.0,126.0 453.3,183.0 512.0,192.0 C570.7,201.0 632.0,188.0 688.0,174.0 C744.0,160.0 792.0,121.5 848.0,108.0 C904.0,94.5 968.0,83.0 1024.0,93.0 C1080.0,103.0 1128.0,171.5 1184.0,168.0 C1240.0,164.5 1282.7,92.0 1360.0,72.0 C1437.3,52.0 1600.0,52.0 1648.0,48.0" keyPoints="0;1;1;1" keyTimes="0;0.6;0.88;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0 0 1 1" begin="1s" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;0.05;0.6;0.88;1" begin="1s" dur="7s" repeatCount="indefinite"/>
+    </g>
+    <ellipse cx="800.0" cy="150.0" rx="440" ry="105" fill="url(#veil)"/>
     <text x="800.0" y="184.0" text-anchor="middle" font-family="SG,-apple-system,'Segoe UI',sans-serif" font-size="96" font-weight="700" letter-spacing="-1" fill="#e6edf3">Hi, I'm <tspan fill="url(#name)">Kamil</tspan></text>
   </g>
   <rect x="1" y="1" width="1598" height="298" rx="20" fill="none" stroke="#30363d" stroke-width="2"/>
