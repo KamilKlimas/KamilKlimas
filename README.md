@@ -15,7 +15,7 @@
 
 ## Tech Stack
 
-<img src="assets/stack.svg" width="100%" alt="Languages: Python, TypeScript, JavaScript, C#, PHP, HTML5, CSS. Frameworks: React, FastAPI. Databases: PL/SQL, PostgreSQL, MariaDB, MongoDB. ML &amp; Data: PyTorch, scikit-learn, pandas, NumPy. Tools: Git, GitHub, Docker, Linux, Photoshop, DaVinci Resolve.">
+<img src="assets/stack.svg" width="100%" alt="Languages: Python, TypeScript, JavaScript, C, C#, PHP, HTML5, CSS. Frameworks: React, FastAPI. Databases: PL/SQL, PostgreSQL, MariaDB, MongoDB. ML &amp; Data: PyTorch, scikit-learn, pandas, NumPy. Tools: Git, GitHub, Docker, Linux, Photoshop, DaVinci Resolve.">
 
 </div>
 
